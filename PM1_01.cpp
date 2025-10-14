@@ -5,11 +5,16 @@
 
 int main()
 {
-    int playerSpeed = 5;
+    int enemyCount = 5;
     std::cout << "Hello World!\n";
     std::cout << "プレイヤーを作成した。\n";
-    std::cout << "プレイヤーがジャンプできるになった！！\n";
-    std::cout << "プレイヤーが"<<playerSpeed<<"の速さで移動\n";
+    std::cout << "プレイヤーに移動処理を追加。\n";
+    std::cout << "プレイヤーが攻撃できるようになった。\n";
+
+    std::cout << "プレイヤーの動作テスト!\n";
+    std::cout << "プルリクエストのテスト!\n";
+
+    std::cout << "敵を"<<enemyCount<<"生成した！\n";
 
     
 
