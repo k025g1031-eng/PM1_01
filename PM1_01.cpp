@@ -5,7 +5,19 @@
 
 int main()
 {
+    int enemyCount = 5;
     std::cout << "Hello World!\n";
+    std::cout << "プレイヤーを作成した。\n";
+    std::cout << "プレイヤーに移動処理を追加。\n";
+    std::cout << "プレイヤーが攻撃できるようになった。\n";
+
+    std::cout << "プレイヤーの動作テスト!\n";
+    std::cout << "プルリクエストのテスト!\n";
+
+    std::cout << "敵を"<<enemyCount<<"生成した！\n";
+
+    
+
 }
 
 // 运行程序: Ctrl + F5 或调试 >“开始执行(不调试)”菜单
